@@ -1,0 +1,26 @@
+{
+  "name": "structurizr-c4-skill",
+  "version": "0.1.0",
+  "description": "Agent skill to generate, validate and view C4 architecture diagrams with the Structurizr DSL locally (no Docker).",
+  "license": "MIT",
+  "author": "Tacuchi",
+  "files": [
+    "skills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "github:Tacuchi/structurizr-c4-skill"
+  },
+  "keywords": [
+    "agent-skill",
+    "skills",
+    "c4",
+    "c4-model",
+    "structurizr",
+    "architecture",
+    "diagrams-as-code",
+    "claude-code",
+    "cursor",
+    "codex"
+  ]
+}
